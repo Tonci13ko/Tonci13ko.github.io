@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>END POINT d. o. o. | Business Consulting</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: "Georgia", serif;
+            color: #1f1f1f;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            font-weight: normal;
+        }
+        section {
+            padding: 80px 10%;
+        }
+        .hero {
+            background: #f2f2f2;
+            text-align: center;
+            padding: 120px 10%;
+        }
+        .hero h1 {
+            font-size: 48px;
+            letter-spacing: 2px;
+        }
+        .hero p {
+            max-width: 800px;
+            margin: 20px auto 0;
+            font-size: 18px;
+        }
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+        .services, .advantages, .process {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        .contacts {
+            display: flex;
+            align-items: center;
+            background: #e9e9e9;
+            padding: 0;
+        }
+        .contacts-text {
+            flex: 1;
+            padding: 80px;
+        }
+        .contacts-image {
+            flex: 1;
+            background: url("https://images.unsplash.com/photo-1503387762-592deb58ef4e") center/cover no-repeat;
+            min-height: 500px;
+        }
+        .contact-form {
+            max-width: 600px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            font-family: inherit;
+            border: 1px solid #aaa;
+        }
+        button {
+            padding: 12px 30px;
+            background: #1f1f1f;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background: #1f1f1f;
+            color: #fff;
+            padding: 40px 10%;
+            font-size: 14px;
+        }
+        @media (max-width: 900px) {
+            .services, .advantages, .process {
+                grid-template-columns: 1fr;
+            }
+            .contacts {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- 1. Главный экран -->
+<section class="hero">
+    <h1>END POINT d. o. o.</h1>
+    <p>
+        Poslovno savjetovanje u području građevinskih tehnologija, arhitekture,
+        dizajnerskih rješenja i organizacije građevinskih zahvata.  
+        Pomažemo investitorima i tvrtkama donositi tehnički i ekonomski utemeljene odluke,
+        smanjujući rizike i povećavajući vrijednost svakog projekta.
+    </p>
+</section>
+
+<!-- 2. Про нас -->
+<section>
+    <h2 class="section-title">Tko smo mi</h2>
+    <p>
+        END POINT d. o. o. je konzultantska tvrtka specijalizirana za savjetovanje u
+        kompleksnim projektima unutar građevinskog i arhitektonskog sektora.
+        Naš rad temelji se na analizi tehnologija gradnje, racionalizaciji procesa
+        i usklađivanju dizajnerskih ideja s realnim tehničkim mogućnostima.
+        Sudjelujemo u projektima od rane faze koncepta do pripreme izvođenja.
+        Klijentima pomažemo razumjeti troškove, rokove i tehnička ograničenja.
+        Naš cilj je jasan završetak projekta bez nepotrebnih kompromisa.
+    </p>
+</section>
+
+<!-- 3. Сервисы -->
+<section>
+    <h2 class="section-title">Naše usluge</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Građevinsko i tehničko savjetovanje</h3>
+            <p>
+                Analiziramo odabrane građevinske tehnologije, materijale i sustave.
+                Procjenjujemo njihovu izvedivost u odnosu na budžet, rokove i uvjete gradnje.
+                Pomažemo u donošenju tehnički ispravnih i dugoročno isplativih odluka.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Arhitektonska i dizajnerska podrška</h3>
+            <p>
+                Savjetujemo u razvoju arhitektonskih i interijerskih rješenja.
+                Usmjeravamo dizajn prema funkcionalnosti, održivosti i realnim mogućnostima izvedbe.
+                Povezujemo estetske ciljeve s tehničkom logikom projekta.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Konzultacije za adaptacije i rekonstrukcije</h3>
+            <p>
+                Pružamo stručnu podršku kod renovacija, sanacija i rekonstrukcija objekata.
+                Procjenjujemo postojeće stanje i predlažemo optimalne tehničke zahvate.
+                Cilj nam je smanjiti nepredviđene troškove i produženja radova.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 4. Преимущества -->
+<section>
+    <h2 class="section-title">Zašto surađivati s nama</h2>
+    <div class="advantages">
+        <div class="card">
+            <h3>Praktičan pristup</h3>
+            <p>
+                Ne nudimo teorijska rješenja, već preporuke koje se mogu stvarno realizirati
+                na gradilištu i u okviru projekta.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Neovisno savjetovanje</h3>
+            <p>
+                Radimo isključivo u interesu klijenta, bez vezanosti za izvođače ili dobavljače,
+                što jamči objektivnost.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Kontrola rizika</h3>
+            <p>
+                Pomažemo u ranom prepoznavanju tehničkih i organizacijskih rizika
+                kako bi se izbjegli skupi problemi u kasnijim fazama.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 5. Процесс -->
+<section>
+    <h2 class="section-title">Kako radimo</h2>
+    <div class="process">
+        <div class="card">
+            <h3>Analiza projekta</h3>
+            <p>
+                Upoznajemo se s ciljevima, dokumentacijom i tehničkim okvirom projekta.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Stručno savjetovanje</h3>
+            <p>
+                Predlažemo optimalna rješenja, tehnologije i pristupe izvedbi.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Podrška u provedbi</h3>
+            <p>
+                Pratimo projekt i pomažemo u rješavanju tehničkih pitanja tijekom realizacije.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. Контакты -->
+<section class="contacts">
+    <div class="contacts-text">
+        <h2 class="section-title">Stupimo u kontakt</h2>
+        <p>
+            Ako planirate projekt ili trebate stručno mišljenje,
+            slobodno nam se obratite putem e-maila.
+            Rado ćemo razmotriti vašu situaciju i predložiti sljedeće korake.
+        </p>
+        <p>
+            <strong>Email:</strong> team@end-point.pro<br>
+            <strong>Adresa:</strong> Kralja Držislava 89, 21000 Split
+        </p>
+    </div>
+    <div class="contacts-image"></div>
+</section>
+
+<!-- 7. Контактная форма -->
+<section>
+    <h2 class="section-title">Pošaljite upit</h2>
+    <div class="contact-form">
+        <p>
+            Ostavite nam kratku poruku i osnovne podatke,
+            a mi ćemo vam se javiti u najkraćem mogućem roku.
+        </p>
+        <form>
+            <input type="text" placeholder="Vaše ime">
+            <input type="email" placeholder="Vaš e-mail">
+            <textarea rows="4" placeholder="Vaša poruka"></textarea>
+            <button type="submit">Pošalji</button>
+        </form>
+    </div>
+</section>
+
+<!-- 8. Футер -->
+<footer>
+    <p>
+        © 2026 END POINT d. o. o.  
+        Poslovno savjetovanje u području građevinskih tehnologija, arhitekture i dizajna.
+    </p>
+</footer>
+
+</body>
+</html>
